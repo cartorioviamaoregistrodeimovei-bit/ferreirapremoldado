@@ -3,7 +3,7 @@
 # ============================================
 # Script de Instalação - Ferreira Pré-Moldados
 # ============================================
-old
+
 # Configurações
 SERVER_IP="0.0.0.0"  # Altere para o IP desejado (0.0.0.0 = todas interfaces)
 SERVER_PORT="3000"   # Altere para a porta desejada

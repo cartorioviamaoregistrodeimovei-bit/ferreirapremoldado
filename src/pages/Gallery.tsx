@@ -128,12 +128,14 @@ export function Gallery() {
                 key={project.id}
                 className="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
               >
-                <div className="aspect-[4/3] overflow-hidden">
+                <div className="aspect-[4/3] overflow-hidden bg-gray-200">
                   <img
                     src={project.image}
-                    alt={project.title}
+                    alt={`${project.title} - Muro pré-moldado em Viamão e Porto Alegre RS`}
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    width="400"
+                    height="300"
                   />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">

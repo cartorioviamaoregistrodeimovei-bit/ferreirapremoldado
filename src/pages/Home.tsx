@@ -72,8 +72,8 @@ export function Home() {
   return (
     <>
       <SEO
-        title="Muros Pré-Moldados RS | Placas de Concreto e Gradil"
-        description="Fábrica de muros pré-moldados, placas de concreto, gradil e galpões no RS. Atendemos Porto Alegre, Viamão, Região Metropolitana, Serra Gaúcha e Litoral Norte. Instalação rápida. Orçamento grátis!"
+        title="Muros Pré-Moldados em Viamão e Porto Alegre RS"
+        description="Muros pré-moldados de alta qualidade em Viamão, Porto Alegre e região. Fabricação própria de placas de concreto, gradil pré-moldado e galpões. Instalação rápida e orçamento grátis. 15 anos de experiência no RS."
         keywords="muro pré-moldado, muros pré-moldados, pré moldado, pre moldado, premoldado, placa de concreto, placas de concreto, muro de concreto, gradil pré-moldado, gradil pre moldado, muro pronto, cerca pré-moldada, painel pré-moldado, muro pré fabricado, pré moldados rs, premoldados porto alegre, muro viamão, muros prontos, construção de muro, empresa de pré-moldados, fábrica de pré-moldados, instalação de muro, muro residencial, muro comercial, muro industrial, cercamento, fechamento de terreno, galpão pré-fabricado"
         canonicalUrl="https://ferreirapremoldados.com.br/"
       />
@@ -85,14 +85,16 @@ export function Home() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-              Muros Pré-Moldados de{' '}
-              <span className="text-accent-green">Alta Qualidade</span>
+              Muros Pré-Moldados Viamão e Porto Alegre
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-300 leading-relaxed">
-              Oferecemos a proteção que você precisa com a qualidade que você merece!
+              Fabricação e instalação de muros pré-moldados com 15 anos de experiência no Rio Grande do Sul
             </p>
-            <p className="text-lg mb-10 text-gray-400">
-              Especialistas em fabricação e instalação de muros de placas pré-moldadas em Viamão e região metropolitana de Porto Alegre.
+            <p className="text-lg mb-6 text-gray-200">
+              A Ferreira Pré-Moldados é referência em muros pré-moldados em Viamão, Porto Alegre e toda região metropolitana do RS. Oferecemos soluções completas em placas de concreto pré-moldadas, gradil pré-moldado, cercas, galpões e estruturas pré-fabricadas. Nossa empresa atua há mais de 15 anos no mercado gaúcho, garantindo qualidade superior, instalação rápida e os melhores preços da região.
+            </p>
+            <p className="text-lg mb-10 text-gray-300">
+              Trabalhamos com fabricação própria de muros pré-moldados, utilizando concreto de primeira linha e tecnologia moderna. Atendemos residências, empresas, indústrias, condomínios, sítios e fazendas em toda região metropolitana de Porto Alegre, Serra Gaúcha e Litoral Norte. Nossos muros pré-moldados são a solução ideal para quem busca segurança, durabilidade e economia.
             </p>
             <div className="sr-only">
               Atendemos: Viamão, Porto Alegre, Alvorada, Gravataí, Cachoeirinha, Canoas, Guaíba, Eldorado do Sul, Novo Hamburgo, São Leopoldo, Sapucaia do Sul, Esteio, Sapiranga, Campo Bom, Dois Irmãos, Nova Santa Rita, Charqueadas, Triunfo, Montenegro, São Jerônimo, Portão, Estância Velha, Ivoti, Parobé, Taquara, Rolante, Igrejinha, Três Coroas, Santo Antônio da Patrulha, Glorinha, Arambaré, Barra do Ribeiro, Sentinela do Sul, Sertão Santana, General Câmara, Mariana Pimentel, Pantano Grande, Barão do Triunfo, Butiá, Minas do Leão, São Sebastião do Caí, Brochier, Capela de Santana, Harmonia, Lindolfo Collor, Maratá, Nova Hartz, Picada Café, Presidente Lucena, Riozinho, Salvador do Sul, Santa Maria do Herval, São José do Sul, São Pedro da Serra, Tupandi, Vale Real, Araricá, Caraá, Gramado, Canela, Nova Petrópolis, Osório, Tramandaí, Capão da Canoa, Torres, Imbé, Xangri-lá, Arroio do Sal, Cidreira, Balneário Pinhal, Palmares do Sul, Mostardas, Tavares, Camaquã, Tapes. Muros pré-moldados, placas de concreto, gradil pré-moldado, muro pronto, cerca pré-moldada, instalação de muro, fabricação própria.
@@ -164,7 +166,7 @@ export function Home() {
                 <div className="h-56 overflow-hidden">
                   <img
                     src={product.image}
-                    alt={product.name}
+                    alt={`${product.name} - Muro pré-moldado de concreto em Viamão e Porto Alegre RS`}
                     loading="lazy"
                     className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                   />
