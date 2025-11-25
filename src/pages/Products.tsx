@@ -114,7 +114,7 @@ export function Products() {
         title="Produtos Pré-Moldados | Muros, Gradis e Placas de Concreto"
         description="Catálogo completo de muros pré-moldados: gradil de ponta, gradil moldura, placa bipartida, placa cega, galpões pré-fabricados. Concreto de alta resistência. Veja fotos e características!"
         keywords="muro pré-moldado, muro pre moldado, gradil pré-moldado, gradil de ponta, gradil moldura, placa de concreto, placa cega, placa bipartida, muro cego, painel de concreto, cerca pré-moldada, muro pronto, tipos de muro, modelos de muro, galpão pré-fabricado, estrutura pré-moldada, muro residencial, muro industrial"
-        canonicalUrl="https://ferreirapremoldados.com.br/produtos"
+        canonicalUrl="https://ferreirapremoldado.com.br/produtos"
       />
 
       <section className="bg-gradient-to-br from-primary-900 to-primary-800 text-white py-20">

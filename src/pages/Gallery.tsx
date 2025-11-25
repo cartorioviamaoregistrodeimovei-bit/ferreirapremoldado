@@ -99,7 +99,7 @@ export function Gallery() {
         title="Galeria de Fotos | Muros Pré-Moldados Instalados"
         description="Veja fotos reais de muros pré-moldados, gradis e placas de concreto instalados. Galeria completa com projetos residenciais, comerciais e industriais já executados."
         keywords="fotos de muros pré-moldados, fotos de gradil, fotos muro pronto, galeria de muros, projetos executados, trabalhos realizados, portfólio de muros, exemplos de muros, modelos instalados, obras concluídas, referencia de muro, antes e depois, muros prontos fotos"
-        canonicalUrl="https://ferreirapremoldados.com.br/galeria"
+        canonicalUrl="https://ferreirapremoldado.com.br/galeria"
       />
 
       <section className="bg-gradient-to-br from-primary-900 to-primary-800 text-white py-20">

@@ -1,9 +1,15 @@
 # Redirect www to non-www
-https://www.ferreirapremoldados.com.br/* https://ferreirapremoldados.com.br/:splat 301!
+https://www.ferreirapremoldado.com.br/* https://ferreirapremoldado.com.br/:splat 301!
+
+# Redirect old domain with 's' to correct domain without 's'
+https://www.ferreirapremoldados.com.br/* https://ferreirapremoldado.com.br/:splat 301!
+https://ferreirapremoldados.com.br/* https://ferreirapremoldado.com.br/:splat 301!
 
 # Redirect HTTP to HTTPS
-http://ferreirapremoldados.com.br/* https://ferreirapremoldados.com.br/:splat 301!
-http://www.ferreirapremoldados.com.br/* https://ferreirapremoldados.com.br/:splat 301!
+http://ferreirapremoldado.com.br/* https://ferreirapremoldado.com.br/:splat 301!
+http://www.ferreirapremoldado.com.br/* https://ferreirapremoldado.com.br/:splat 301!
+http://ferreirapremoldados.com.br/* https://ferreirapremoldado.com.br/:splat 301!
+http://www.ferreirapremoldados.com.br/* https://ferreirapremoldado.com.br/:splat 301!
 
 # SPA fallback - must be last
 /* /index.html 200

@@ -54,7 +54,7 @@ export function Contact() {
         title="Contato | Orçamento Grátis de Muro Pré-Moldado"
         description="Solicite orçamento gratuito de muro pré-moldado! Atendimento rápido por WhatsApp, telefone ou email. Atendemos todo RS. Resposta em até 24h!"
         keywords="orçamento muro pré-moldado, orçamento de muro, preço muro pré-moldado, quanto custa muro, valor muro pré-moldado, contato pré-moldados, solicitar orçamento, pedir orçamento, whatsapp pré-moldados, telefone muros, orçamento rápido, orçamento gratuito, orçamento sem compromisso"
-        canonicalUrl="https://ferreirapremoldados.com.br/contato"
+        canonicalUrl="https://ferreirapremoldado.com.br/contato"
       />
 
       <section className="relative bg-gradient-to-br from-primary-900 to-primary-800 text-white py-20 overflow-hidden">

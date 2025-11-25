@@ -117,7 +117,7 @@ export function Services() {
         title="Serviços | Instalação e Fabricação de Muros Pré-Moldados"
         description="Serviço completo de muros pré-moldados: medição gratuita, fabricação própria, transporte e instalação profissional. Equipe experiente. Orçamento sem compromisso!"
         keywords="instalação de muro, instalação muro pré-moldado, serviço de muro, colocação de muro, montagem de muro, fabricação de muro, construção de muro, empresa instaladora, serviço completo, mão de obra especializada, instalador de muro, construtor de muro, execução de muro, medição de terreno, orçamento de muro, projeto de muro, consultoria técnica"
-        canonicalUrl="https://ferreirapremoldados.com.br/servicos"
+        canonicalUrl="https://ferreirapremoldado.com.br/servicos"
       />
 
       <section className="bg-gradient-to-br from-primary-900 to-primary-800 text-white py-20">

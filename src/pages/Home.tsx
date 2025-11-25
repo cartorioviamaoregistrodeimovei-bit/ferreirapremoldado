@@ -75,7 +75,7 @@ export function Home() {
         title="Muros Pré-Moldados em Viamão e Porto Alegre RS"
         description="Muros pré-moldados de alta qualidade em Viamão, Porto Alegre e região. Fabricação própria de placas de concreto, gradil pré-moldado e galpões. Instalação rápida e orçamento grátis. 15 anos de experiência no RS."
         keywords="muro pré-moldado, muros pré-moldados, pré moldado, pre moldado, premoldado, placa de concreto, placas de concreto, muro de concreto, gradil pré-moldado, gradil pre moldado, muro pronto, cerca pré-moldada, painel pré-moldado, muro pré fabricado, pré moldados rs, premoldados porto alegre, muro viamão, muros prontos, construção de muro, empresa de pré-moldados, fábrica de pré-moldados, instalação de muro, muro residencial, muro comercial, muro industrial, cercamento, fechamento de terreno, galpão pré-fabricado"
-        canonicalUrl="https://ferreirapremoldados.com.br/"
+        canonicalUrl="https://ferreirapremoldado.com.br/"
       />
 
       <section className="relative bg-gradient-to-br from-primary-900 via-primary-800 to-primary text-white overflow-hidden">

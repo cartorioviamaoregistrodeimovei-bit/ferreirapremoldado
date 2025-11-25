@@ -9,7 +9,7 @@ interface SEOProps {
 }
 
 export function SEO({ title, description, keywords, ogImage, canonicalUrl }: SEOProps) {
-  const baseUrl = 'https://ferreirapremoldados.com.br';
+  const baseUrl = 'https://ferreirapremoldado.com.br';
   const fullTitle = `${title} | Ferreira Pré-Moldados`;
   const defaultImage = `${baseUrl}/og-image.jpg`;
 

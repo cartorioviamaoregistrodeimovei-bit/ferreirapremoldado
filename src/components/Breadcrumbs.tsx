@@ -26,13 +26,13 @@ export function Breadcrumbs() {
         "@type": "ListItem",
         "position": 1,
         "name": "Início",
-        "item": "https://ferreirapremoldados.com.br/"
+        "item": "https://ferreirapremoldado.com.br/"
       },
       ...pathnames.map((path, index) => ({
         "@type": "ListItem",
         "position": index + 2,
         "name": pageNames[path] || path,
-        "item": `https://ferreirapremoldados.com.br/${pathnames.slice(0, index + 1).join('/')}`
+        "item": `https://ferreirapremoldado.com.br/${pathnames.slice(0, index + 1).join('/')}`
       }))
     ]
   };

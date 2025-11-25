@@ -8,7 +8,7 @@ export function NotFound() {
       <SEO
         title="Página Não Encontrada - 404"
         description="A página que você procura não existe. Visite nossa página inicial para ver nossos muros pré-moldados, placas de concreto e gradil em Viamão e Porto Alegre RS."
-        canonicalUrl="https://ferreirapremoldados.com.br/404"
+        canonicalUrl="https://ferreirapremoldado.com.br/404"
       />
 
       <div className="min-h-screen bg-gradient-to-br from-primary-900 via-primary-800 to-primary flex items-center justify-center px-4">

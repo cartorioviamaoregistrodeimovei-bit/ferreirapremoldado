@@ -59,7 +59,7 @@ export function About() {
         title="Sobre Nós | Ferreira Pré-Moldados - 15 Anos de Experiência"
         description="Empresa especializada em muros pré-moldados com mais de 15 anos de experiência. Fábrica própria, equipe qualificada e milhares de projetos executados no RS."
         keywords="empresa de pré-moldados, fábrica de muros, fabricante de pré-moldados, empresa de muros, ferreira pré-moldados, pré-moldados viamão, empresa confiável, tradição em muros, experiência em pré-moldados, empresa familiar, negócio sólido"
-        canonicalUrl="https://ferreirapremoldados.com.br/sobre"
+        canonicalUrl="https://ferreirapremoldado.com.br/sobre"
       />
 
       <section className="bg-gradient-to-br from-primary-900 to-primary-800 text-white py-20">

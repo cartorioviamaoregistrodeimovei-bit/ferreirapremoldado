@@ -4,98 +4,98 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 
   <url>
-    <loc>https://ferreirapremoldados.com.br/</loc>
+    <loc>https://ferreirapremoldado.com.br/</loc>
     <lastmod>2025-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-frente-casa.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-frente-casa.jpg</image:loc>
       <image:title>Muro Pré-Moldado Residencial</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-construcao.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-construcao.jpg</image:loc>
       <image:title>Instalação de Muro Pré-Moldado</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://ferreirapremoldados.com.br/produtos</loc>
+    <loc>https://ferreirapremoldado.com.br/produtos</loc>
     <lastmod>2025-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-portao.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-portao.jpg</image:loc>
       <image:title>Gradil com Portão</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-angulo.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-angulo.jpg</image:loc>
       <image:title>Gradil Moldura</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://ferreirapremoldados.com.br/servicos</loc>
+    <loc>https://ferreirapremoldado.com.br/servicos</loc>
     <lastmod>2025-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://ferreirapremoldados.com.br/galeria</loc>
+    <loc>https://ferreirapremoldado.com.br/galeria</loc>
     <lastmod>2025-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-portao.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-portao.jpg</image:loc>
       <image:title>Muro com Portão</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-casa.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-casa.jpg</image:loc>
       <image:title>Residência Completa</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-frente-casa.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-frente-casa.jpg</image:loc>
       <image:title>Frente Residencial</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-vegetacao.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-vegetacao.jpg</image:loc>
       <image:title>Integração com Paisagismo</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-angulo.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-angulo.jpg</image:loc>
       <image:title>Gradil Moldura</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-alto-terreno.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-alto-terreno.jpg</image:loc>
       <image:title>Muro Alto para Terreno</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-construcao.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-construcao.jpg</image:loc>
       <image:title>Instalação em Andamento</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-detalhe.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-detalhe.jpg</image:loc>
       <image:title>Detalhe de Acabamento</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/muro-arame.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/muro-arame.jpg</image:loc>
       <image:title>Projeto com Tela</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ferreirapremoldados.com.br/palanques.jpg</image:loc>
+      <image:loc>https://ferreirapremoldado.com.br/palanques.jpg</image:loc>
       <image:title>Estruturas e Palanques</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://ferreirapremoldados.com.br/sobre</loc>
+    <loc>https://ferreirapremoldado.com.br/sobre</loc>
     <lastmod>2025-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://ferreirapremoldados.com.br/contato</loc>
+    <loc>https://ferreirapremoldado.com.br/contato</loc>
     <lastmod>2025-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
